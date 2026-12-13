@@ -1,0 +1,32 @@
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+**/application-secrets.properties
+*.local.properties
+*.pem
+*.key
+*.p12
+*.jks
+
+# Local document & payslip storage (sensitive user/employee files)
+hrms-storage/
+backend/hrms-storage/
+
+# Dependencies & build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+build/
+coverage/
+backend/target/
+target/
+
+# Logs & OS/IDE files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
